@@ -1,24 +1,77 @@
-# 💫 About Me:
-I'm currently doing software engineering diploma in Memon industrial and technical institute. <br>And doing external course of web and app development in SMIT.<br>My goal is to become Software Developer and master it 
-
-
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Wahaj.x87) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/wahaj.x87) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/m-wahaj-asif) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@wahaj_x46) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:wahajwahaj200@gmail.com) 
-
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=mwahajx87&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=mwahajx87&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mwahajx87&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=mwahajx87&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=mwahajx87&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=250&section=header&text=M.%20Wahaj%20Asif&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Aspiring%20Software%20Developer%20%7C%20Web%20%26%20App%20Developer&descAlignY=58&descSize=18)
+ 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=00C6FF&center=true&vCenter=true&width=650&lines=Building+Scalable+Web+%26+Mobile+Apps;Software+Engineering+Diploma+Student;Crafting+Production-Grade+Code;Always+Learning%2C+Always+Building)](https://git.io/typing-svg)
+ 
 ---
-[![](https://visitcount.itsvg.in/api?id=mwahajx87&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+ 
+## 🚀 About Me
+ 
+> Aspiring Software Developer passionate about crafting scalable, production-grade web and mobile applications.
+ 
+| 🎓 Education | 📌 Detail |
+|---|---|
+| **Diploma Program** | Software Engineering Diploma — Memon Industrial and Technical Institute (MITI) |
+| **External Training** | Web & App Development — Saylani Mass IT Training (SMIT) |
+| **Current Goal** | Mastering software engineering to build scalable, production-grade web & mobile apps |
+ 
+- 🔭 Currently sharpening my skills in **modern web development**
+- 🌱 Continuously learning full-stack concepts through **MITI** and **SMIT**
+- 🎯 Aiming to become a **production-ready Software Developer**
+- ⚡ Fun fact: I turn coffee ☕ into code
+---
+ 
+## 🛠️ Tech Stack (3D-Styled Icons)
+ 
+![Tech Stack](https://skillicons.dev/icons?i=html,css,js,react,mongodb,npm,netlify,vercel&theme=dark&perline=8)
+ 
+![Divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header)
+ 
+---
+ 
+## 🌐 Connect With Me
+ 
+[![Facebook](https://skillicons.dev/icons?i=facebook&theme=dark)](https://facebook.com/Wahaj.x87)
+[![Instagram](https://skillicons.dev/icons?i=instagram&theme=dark)](https://instagram.com/wahaj.x87)
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin&theme=dark)](https://linkedin.com/in/m-wahaj-asif)
+[![TikTok](https://skillicons.dev/icons?i=tiktok&theme=dark)](https://tiktok.com/@wahaj_x46)
+[![Gmail](https://skillicons.dev/icons?i=gmail&theme=dark)](mailto:wahajwahaj200@gmail.com)
+ 
+---
+ 
+## 📊 GitHub Stats (Animated & Glowing)
+ 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mwahajx87&theme=radical&hide_border=false&include_all_commits=true&count_private=true&border_radius=10)
+ 
+![Streak Stats](https://nirzak-streak-stats.vercel.app/?user=mwahajx87&theme=radical&hide_border=false&border_radius=10)
+ 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mwahajx87&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact&border_radius=10)
+ 
+---
+ 
+## 🏆 GitHub Trophies (Glowing 3D Style)
+ 
+![Trophies](https://github-profile-trophy.vercel.app/?username=mwahajx87&theme=radical&no-frame=false&no-bg=true&margin-w=8&column=4)
+ 
+---
+ 
+## 🤝 Top Contributed Repo
+ 
+![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=mwahajx87&limit=5&theme=dark&combine_all_yearly_contributions=true)
+ 
+---
+ 
+## 🐍 Contribution Snake (Animated)
+ 
+![Snake animation](https://raw.githubusercontent.com/mwahajx87/mwahajx87/output/github-contribution-grid-snake-dark.svg)
+ 
+> ℹ️ This animated snake "eats" your contribution graph. It renders automatically once you add the [Snake GitHub Action](https://github.com/Platane/snk) to your profile repository — see the setup note at the bottom of this file.
+ 
+---
+ 
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:2c5364,100:0f2027&height=150&section=footer&animation=twinkling)
+ 
+![Visitor Count](https://visitcount.itsvg.in/api?id=mwahajx87&icon=0&color=0)
+ 
+**Thanks for stopping by — let's build something great together! 🚀**
+ 
+---
